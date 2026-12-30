@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/b5c493e6e2156547750f4f6df7670dd9b03bc96f113cd268b25eb2276870d5a8/WindMillCSJAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/b66b1673239b14ad5a83c6da507a9fa44f1a15289cca32ef1a1f16bd56578c92/WindMillCSJAdapter.xcframework.zip",
     "filename": "WindMillCSJAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "89b2236d93f04a7cedcd88c023bed58db04cd8eaa6820e5c40d979bded9a8475",
+      "Package.swift": "810e37754da02e0c423f707e3548f59360d6c980aac084041f24fcb580320079",
       "Sources/CSJAdapterSupport/Support.swift": "e63071bbb7e4c86fbff06f65eaf035e6ea2c313c5e1227b1fae4fff2d1ce3e05"
     },
     "product": "CSJAdapter",
-    "repo": "WindMillCSJAdapter-RC-spm",
-    "sha256": "b5c493e6e2156547750f4f6df7670dd9b03bc96f113cd268b25eb2276870d5a8",
-    "tag": "5.12.3",
-    "url": "https://github.com/songgangqiang0619/WindMillCSJAdapter-RC-spm.git"
+    "repo": "WindMillCSJAdapter-RC",
+    "sha256": "b66b1673239b14ad5a83c6da507a9fa44f1a15289cca32ef1a1f16bd56578c92",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillCSJAdapter-RC.git"
   },
-  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
   "sdk_version": "5.12.1",
-  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
   "status": "rc"
 }

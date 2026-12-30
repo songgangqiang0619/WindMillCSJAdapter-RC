@@ -1,5 +1,5 @@
 # WindMillCSJAdapter-RC
 
-RC tag `5.12.3` · Product `CSJAdapter`.
+RC tag `5.12.4` · Product `CSJAdapter`.
 
-Includes the ToBid adapter binary; pulls ToBidSDK `5.12.3` and the official ad network SDK as dependencies.
+Includes the ToBid adapter binary; pulls ToBidSDK `5.12.4` and the official ad network SDK as dependencies.
