@@ -1,4 +1,4 @@
-# WindMillCSJAdapter-RC-spm
+# WindMillCSJAdapter-RC
 
 RC tag `5.12.3` · Product `CSJAdapter`.
 
